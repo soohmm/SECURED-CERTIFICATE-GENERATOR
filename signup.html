@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+    <link rel="stylesheet" type="text/css" href="signup.css">
+</head>
+<body>
+    <div class="signup-container">
+        <h2>Sign Up</h2>
+        <form action="signup.php" method="POST" class="signup-form" onsubmit="return validateForm();">
+            
+            <label for="fullname">Fulll Name:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required><br>
+
+            <ul class="password-rules" id="passwordRules">
+                <li id="length">At least 8 characters</li>
+                <li id="uppercase">At least 1 uppercase letter</li>
+                <li id="lowercase">At least 1 lowercase letter</li>
+                <li id="number">At least 1 number</li>
+                <li id="special">At least 1 special character (@$!%*?&)</li>
+            </ul>
+            <br>
+
+            <label for="confirm_password">Confirm Password:</label><br>
+            <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm your password" required><br><br>
+
+            <button type="submit">Sign Up</button>
+        </form>
+        <p class="login-link">Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+
+    <!-- External JS for password rules -->
+    <script src="signup.js"></script>
+</body>
+</html>
